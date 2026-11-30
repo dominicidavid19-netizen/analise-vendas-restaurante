@@ -1,0 +1,1001 @@
+﻿pedido_id,data,hora,produto,categoria,quantidade,preco_unitario,valor_total,forma_pagamento
+1,2026-09-03,15:46,Prato executivo,Pratos principais,2,26.6,53.2,Dinheiro
+2,2026-09-03,20:43,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+3,2026-09-06,19:55,Prato executivo,Pratos principais,1,28.0,28.0,Cartão de crédito
+4,2026-09-07,12:51,Suco natural,Bebidas,2,9.45,18.9,Pix
+5,2026-09-03,21:58,Salada,Pratos leves,1,18.0,18.0,Pix
+6,2026-09-15,12:44,Refrigerante,Bebidas,3,7.35,22.05,Pix
+7,2026-09-28,16:22,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+8,2026-09-15,19:56,Prato executivo,Pratos principais,2,28.0,56.0,Pix
+9,2026-09-24,20:49,Batata frita,Acompanhamentos,1,11.4,11.4,Pix
+10,2026-09-21,13:48,Salada,Pratos leves,2,17.1,34.2,Cartão de crédito
+11,2026-09-09,15:46,Suco natural,Bebidas,1,8.55,8.55,Cartão de crédito
+12,2026-09-04,16:51,Salada,Pratos leves,2,18.0,36.0,Cartão de crédito
+13,2026-09-03,13:33,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+14,2026-09-07,20:02,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+15,2026-09-14,18:39,Salada,Pratos leves,2,18.0,36.0,Cartão de débito
+16,2026-09-13,12:20,Hambúrguer artesanal,Lanches,2,23.75,47.5,Cartão de crédito
+17,2026-09-22,17:09,Hambúrguer artesanal,Lanches,2,25.0,50.0,Pix
+18,2026-09-14,13:41,Pizza individual,Pizzas,1,32.0,32.0,Pix
+19,2026-09-11,21:57,Refrigerante,Bebidas,1,7.35,7.35,Cartão de débito
+20,2026-09-30,19:47,Pizza individual,Pizzas,1,32.0,32.0,Cartão de débito
+21,2026-09-04,13:27,Pizza individual,Pizzas,1,32.0,32.0,Cartão de débito
+22,2026-09-06,20:29,Batata frita,Acompanhamentos,2,12.6,25.2,Cartão de crédito
+23,2026-09-03,12:38,Batata frita,Acompanhamentos,1,11.4,11.4,Pix
+24,2026-09-15,12:40,Suco natural,Bebidas,1,8.55,8.55,Dinheiro
+25,2026-09-30,14:34,Suco natural,Bebidas,1,8.55,8.55,Cartão de crédito
+26,2026-09-29,20:03,Batata frita,Acompanhamentos,1,11.4,11.4,Dinheiro
+27,2026-09-05,16:34,Pizza individual,Pizzas,1,32.0,32.0,Cartão de crédito
+28,2026-09-16,11:21,Prato executivo,Pratos principais,1,29.4,29.4,Cartão de crédito
+29,2026-09-10,19:06,Pizza individual,Pizzas,2,33.6,67.2,Cartão de débito
+30,2026-09-22,12:36,Pizza individual,Pizzas,1,33.6,33.6,Cartão de crédito
+31,2026-09-17,20:22,Salada,Pratos leves,1,17.1,17.1,Pix
+32,2026-09-29,17:54,Prato executivo,Pratos principais,1,26.6,26.6,Pix
+33,2026-09-09,22:26,Prato executivo,Pratos principais,2,29.4,58.8,Cartão de débito
+34,2026-09-27,17:28,Salada,Pratos leves,2,17.1,34.2,Pix
+35,2026-09-27,19:05,Pizza individual,Pizzas,3,33.6,100.8,Pix
+36,2026-09-08,20:53,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de débito
+37,2026-09-02,14:11,Salada,Pratos leves,4,18.0,72.0,Pix
+38,2026-09-16,11:10,Hambúrguer artesanal,Lanches,2,23.75,47.5,Pix
+39,2026-09-09,19:30,Suco natural,Bebidas,1,9.45,9.45,Cartão de crédito
+40,2026-09-25,19:49,Hambúrguer artesanal,Lanches,3,23.75,71.25,Pix
+41,2026-09-30,16:18,Refrigerante,Bebidas,3,7.0,21.0,Dinheiro
+42,2026-09-09,11:35,Suco natural,Bebidas,1,9.0,9.0,Pix
+43,2026-09-23,22:25,Suco natural,Bebidas,3,9.45,28.35,Cartão de crédito
+44,2026-09-25,20:50,Hambúrguer artesanal,Lanches,2,23.75,47.5,Cartão de débito
+45,2026-09-14,17:13,Suco natural,Bebidas,2,9.45,18.9,Pix
+46,2026-09-19,14:55,Refrigerante,Bebidas,2,7.0,14.0,Cartão de crédito
+47,2026-09-16,13:14,Refrigerante,Bebidas,2,7.35,14.7,Pix
+48,2026-09-04,18:21,Prato executivo,Pratos principais,1,26.6,26.6,Pix
+49,2026-09-28,12:55,Pizza individual,Pizzas,1,32.0,32.0,Pix
+50,2026-09-04,12:11,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de crédito
+51,2026-09-25,14:23,Batata frita,Acompanhamentos,3,12.6,37.8,Pix
+52,2026-09-26,13:53,Pizza individual,Pizzas,1,30.4,30.4,Pix
+53,2026-09-09,14:02,Suco natural,Bebidas,1,8.55,8.55,Pix
+54,2026-09-26,21:41,Prato executivo,Pratos principais,3,26.6,79.8,Dinheiro
+55,2026-09-10,20:48,Refrigerante,Bebidas,2,7.35,14.7,Cartão de crédito
+56,2026-09-05,17:58,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de crédito
+57,2026-09-08,12:15,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+58,2026-09-07,14:44,Pizza individual,Pizzas,2,30.4,60.8,Pix
+59,2026-09-24,21:56,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de débito
+60,2026-09-17,19:12,Suco natural,Bebidas,2,9.45,18.9,Pix
+61,2026-09-06,13:44,Refrigerante,Bebidas,2,7.35,14.7,Cartão de crédito
+62,2026-09-04,12:37,Hambúrguer artesanal,Lanches,3,26.25,78.75,Pix
+63,2026-09-29,20:57,Suco natural,Bebidas,2,9.45,18.9,Dinheiro
+64,2026-09-24,13:43,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+65,2026-09-04,18:33,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de débito
+66,2026-09-23,16:14,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+67,2026-09-22,19:05,Batata frita,Acompanhamentos,2,11.4,22.8,Pix
+68,2026-09-21,21:49,Pizza individual,Pizzas,1,33.6,33.6,Pix
+69,2026-09-10,12:09,Prato executivo,Pratos principais,1,29.4,29.4,Cartão de débito
+70,2026-09-12,18:56,Salada,Pratos leves,1,18.9,18.9,Pix
+71,2026-09-20,19:59,Brownie,Sobremesas,1,9.5,9.5,Cartão de crédito
+72,2026-09-26,12:28,Refrigerante,Bebidas,1,7.0,7.0,Cartão de crédito
+73,2026-09-22,13:49,Batata frita,Acompanhamentos,1,11.4,11.4,Cartão de débito
+74,2026-09-10,20:32,Brownie,Sobremesas,3,9.5,28.5,Pix
+75,2026-09-24,12:50,Brownie,Sobremesas,2,9.5,19.0,Pix
+76,2026-09-20,21:51,Pizza individual,Pizzas,1,30.4,30.4,Cartão de débito
+77,2026-09-25,21:11,Refrigerante,Bebidas,1,6.65,6.65,Pix
+78,2026-09-01,18:58,Pizza individual,Pizzas,2,33.6,67.2,Pix
+79,2026-09-21,21:48,Salada,Pratos leves,2,18.9,37.8,Pix
+80,2026-09-26,13:06,Batata frita,Acompanhamentos,2,11.4,22.8,Cartão de crédito
+81,2026-09-03,12:51,Refrigerante,Bebidas,1,6.65,6.65,Cartão de crédito
+82,2026-09-09,22:44,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+83,2026-09-07,19:53,Hambúrguer artesanal,Lanches,1,26.25,26.25,Dinheiro
+84,2026-09-06,15:32,Suco natural,Bebidas,1,9.45,9.45,Pix
+85,2026-09-08,13:56,Suco natural,Bebidas,2,8.55,17.1,Dinheiro
+86,2026-09-20,12:27,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+87,2026-09-30,13:08,Pizza individual,Pizzas,1,33.6,33.6,Cartão de crédito
+88,2026-09-19,15:09,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+89,2026-09-28,15:02,Batata frita,Acompanhamentos,1,11.4,11.4,Cartão de crédito
+90,2026-09-18,19:32,Refrigerante,Bebidas,1,7.0,7.0,Cartão de débito
+91,2026-09-11,15:32,Suco natural,Bebidas,1,9.45,9.45,Cartão de débito
+92,2026-09-16,21:07,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de débito
+93,2026-09-08,20:18,Batata frita,Acompanhamentos,1,11.4,11.4,Cartão de débito
+94,2026-09-03,12:04,Pizza individual,Pizzas,1,30.4,30.4,Pix
+95,2026-09-02,11:44,Prato executivo,Pratos principais,2,28.0,56.0,Pix
+96,2026-09-12,18:40,Pizza individual,Pizzas,3,30.4,91.2,Dinheiro
+97,2026-09-14,14:46,Refrigerante,Bebidas,2,7.35,14.7,Cartão de crédito
+98,2026-09-12,11:40,Suco natural,Bebidas,1,8.55,8.55,Pix
+99,2026-09-13,22:50,Suco natural,Bebidas,2,9.45,18.9,Pix
+100,2026-09-30,15:50,Hambúrguer artesanal,Lanches,2,25.0,50.0,Cartão de crédito
+101,2026-09-15,12:28,Hambúrguer artesanal,Lanches,3,26.25,78.75,Pix
+102,2026-09-02,13:11,Suco natural,Bebidas,1,9.0,9.0,Pix
+103,2026-09-09,20:14,Suco natural,Bebidas,2,9.0,18.0,Cartão de débito
+104,2026-09-21,12:43,Suco natural,Bebidas,1,9.0,9.0,Cartão de débito
+105,2026-09-10,20:28,Prato executivo,Pratos principais,1,28.0,28.0,Cartão de crédito
+106,2026-09-28,20:23,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+107,2026-09-01,21:23,Suco natural,Bebidas,1,8.55,8.55,Pix
+108,2026-09-11,11:36,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de crédito
+109,2026-09-17,13:00,Refrigerante,Bebidas,2,7.35,14.7,Cartão de crédito
+110,2026-09-30,16:59,Prato executivo,Pratos principais,2,29.4,58.8,Dinheiro
+111,2026-09-19,20:46,Hambúrguer artesanal,Lanches,2,26.25,52.5,Cartão de crédito
+112,2026-09-14,19:25,Brownie,Sobremesas,1,10.5,10.5,Cartão de débito
+113,2026-09-30,14:44,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de crédito
+114,2026-09-24,22:51,Brownie,Sobremesas,1,10.0,10.0,Cartão de débito
+115,2026-09-20,18:05,Salada,Pratos leves,3,18.0,54.0,Pix
+116,2026-09-25,14:57,Hambúrguer artesanal,Lanches,2,23.75,47.5,Cartão de crédito
+117,2026-09-20,20:46,Refrigerante,Bebidas,2,7.0,14.0,Pix
+118,2026-09-02,18:14,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+119,2026-09-16,14:01,Prato executivo,Pratos principais,2,26.6,53.2,Cartão de débito
+120,2026-09-08,14:46,Pizza individual,Pizzas,1,33.6,33.6,Pix
+121,2026-09-04,21:16,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+122,2026-09-11,20:32,Pizza individual,Pizzas,1,33.6,33.6,Pix
+123,2026-09-04,22:34,Refrigerante,Bebidas,1,6.65,6.65,Cartão de débito
+124,2026-09-12,16:20,Pizza individual,Pizzas,1,30.4,30.4,Pix
+125,2026-09-17,15:01,Suco natural,Bebidas,1,9.0,9.0,Dinheiro
+126,2026-09-13,20:30,Pizza individual,Pizzas,3,32.0,96.0,Pix
+127,2026-09-17,21:19,Suco natural,Bebidas,2,8.55,17.1,Cartão de crédito
+128,2026-09-18,13:51,Pizza individual,Pizzas,1,30.4,30.4,Cartão de débito
+129,2026-09-01,18:16,Salada,Pratos leves,2,18.0,36.0,Cartão de crédito
+130,2026-09-14,22:35,Salada,Pratos leves,3,18.9,56.7,Cartão de débito
+131,2026-09-15,18:11,Hambúrguer artesanal,Lanches,2,23.75,47.5,Cartão de crédito
+132,2026-09-29,15:08,Brownie,Sobremesas,1,9.5,9.5,Pix
+133,2026-09-02,12:14,Batata frita,Acompanhamentos,1,12.6,12.6,Pix
+134,2026-09-10,12:38,Hambúrguer artesanal,Lanches,2,25.0,50.0,Pix
+135,2026-09-30,14:18,Batata frita,Acompanhamentos,1,11.4,11.4,Cartão de débito
+136,2026-09-04,11:06,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de crédito
+137,2026-09-17,20:46,Pizza individual,Pizzas,1,32.0,32.0,Cartão de crédito
+138,2026-09-08,19:20,Pizza individual,Pizzas,3,30.4,91.2,Pix
+139,2026-09-15,19:27,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de débito
+140,2026-09-05,11:55,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de crédito
+141,2026-09-15,18:14,Suco natural,Bebidas,2,9.0,18.0,Cartão de débito
+142,2026-09-01,18:27,Salada,Pratos leves,2,17.1,34.2,Pix
+143,2026-09-08,15:55,Suco natural,Bebidas,4,8.55,34.2,Cartão de débito
+144,2026-09-11,14:32,Suco natural,Bebidas,1,9.45,9.45,Pix
+145,2026-09-20,12:19,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+146,2026-09-01,19:50,Refrigerante,Bebidas,1,7.35,7.35,Cartão de débito
+147,2026-09-05,12:35,Hambúrguer artesanal,Lanches,2,23.75,47.5,Cartão de crédito
+148,2026-09-06,22:15,Hambúrguer artesanal,Lanches,4,23.75,95.0,Cartão de crédito
+149,2026-09-12,21:07,Prato executivo,Pratos principais,1,26.6,26.6,Pix
+150,2026-09-19,12:26,Pizza individual,Pizzas,2,32.0,64.0,Cartão de débito
+151,2026-09-06,18:01,Pizza individual,Pizzas,3,33.6,100.8,Cartão de crédito
+152,2026-09-08,18:31,Refrigerante,Bebidas,2,7.0,14.0,Cartão de crédito
+153,2026-09-09,22:45,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de débito
+154,2026-09-01,17:25,Hambúrguer artesanal,Lanches,3,25.0,75.0,Pix
+155,2026-09-05,12:40,Brownie,Sobremesas,1,10.5,10.5,Cartão de débito
+156,2026-09-06,21:14,Batata frita,Acompanhamentos,2,11.4,22.8,Cartão de débito
+157,2026-09-20,17:22,Refrigerante,Bebidas,2,7.0,14.0,Cartão de crédito
+158,2026-09-24,12:46,Prato executivo,Pratos principais,2,29.4,58.8,Pix
+159,2026-09-01,19:12,Hambúrguer artesanal,Lanches,4,26.25,105.0,Cartão de crédito
+160,2026-09-12,21:37,Pizza individual,Pizzas,1,32.0,32.0,Cartão de crédito
+161,2026-09-12,18:24,Prato executivo,Pratos principais,1,26.6,26.6,Pix
+162,2026-09-06,14:46,Hambúrguer artesanal,Lanches,2,23.75,47.5,Pix
+163,2026-09-01,13:57,Hambúrguer artesanal,Lanches,2,25.0,50.0,Pix
+164,2026-09-27,13:58,Suco natural,Bebidas,1,8.55,8.55,Pix
+165,2026-09-04,16:02,Brownie,Sobremesas,2,10.5,21.0,Pix
+166,2026-09-15,13:08,Salada,Pratos leves,3,17.1,51.3,Cartão de débito
+167,2026-09-04,22:59,Brownie,Sobremesas,1,10.0,10.0,Pix
+168,2026-09-05,18:25,Prato executivo,Pratos principais,1,26.6,26.6,Cartão de crédito
+169,2026-09-16,13:09,Hambúrguer artesanal,Lanches,2,25.0,50.0,Cartão de débito
+170,2026-09-18,13:50,Batata frita,Acompanhamentos,2,12.0,24.0,Cartão de débito
+171,2026-09-02,21:12,Hambúrguer artesanal,Lanches,3,26.25,78.75,Pix
+172,2026-09-04,20:37,Batata frita,Acompanhamentos,1,11.4,11.4,Pix
+173,2026-09-27,20:42,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+174,2026-09-16,13:17,Brownie,Sobremesas,3,9.5,28.5,Cartão de débito
+175,2026-09-10,16:31,Suco natural,Bebidas,1,9.45,9.45,Pix
+176,2026-09-14,12:10,Batata frita,Acompanhamentos,3,12.6,37.8,Pix
+177,2026-09-12,13:33,Pizza individual,Pizzas,1,32.0,32.0,Cartão de débito
+178,2026-09-04,14:54,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de crédito
+179,2026-09-20,22:11,Salada,Pratos leves,2,18.0,36.0,Pix
+180,2026-09-15,21:40,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de débito
+181,2026-09-20,20:37,Salada,Pratos leves,1,17.1,17.1,Cartão de crédito
+182,2026-09-28,19:45,Brownie,Sobremesas,1,9.5,9.5,Pix
+183,2026-09-12,12:27,Hambúrguer artesanal,Lanches,2,25.0,50.0,Dinheiro
+184,2026-09-12,14:24,Batata frita,Acompanhamentos,2,12.6,25.2,Cartão de crédito
+185,2026-09-03,21:28,Pizza individual,Pizzas,1,30.4,30.4,Cartão de débito
+186,2026-09-21,11:59,Prato executivo,Pratos principais,2,28.0,56.0,Dinheiro
+187,2026-09-14,19:31,Pizza individual,Pizzas,3,33.6,100.8,Cartão de débito
+188,2026-09-11,14:53,Refrigerante,Bebidas,1,7.0,7.0,Cartão de débito
+189,2026-09-10,19:25,Pizza individual,Pizzas,1,32.0,32.0,Pix
+190,2026-09-14,12:19,Refrigerante,Bebidas,2,7.35,14.7,Pix
+191,2026-09-27,13:19,Salada,Pratos leves,2,18.9,37.8,Cartão de crédito
+192,2026-09-08,12:52,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de crédito
+193,2026-09-28,13:54,Suco natural,Bebidas,2,9.45,18.9,Cartão de crédito
+194,2026-09-29,13:18,Pizza individual,Pizzas,4,32.0,128.0,Pix
+195,2026-09-14,11:41,Batata frita,Acompanhamentos,3,12.6,37.8,Cartão de crédito
+196,2026-09-19,21:50,Pizza individual,Pizzas,1,33.6,33.6,Cartão de crédito
+197,2026-09-14,14:37,Pizza individual,Pizzas,3,33.6,100.8,Cartão de débito
+198,2026-09-28,22:01,Salada,Pratos leves,2,18.9,37.8,Cartão de crédito
+199,2026-09-19,13:27,Refrigerante,Bebidas,1,6.65,6.65,Cartão de crédito
+200,2026-09-08,14:17,Salada,Pratos leves,2,17.1,34.2,Pix
+201,2026-09-11,14:00,Salada,Pratos leves,2,17.1,34.2,Cartão de débito
+202,2026-09-05,12:06,Brownie,Sobremesas,1,10.0,10.0,Pix
+203,2026-09-01,18:25,Prato executivo,Pratos principais,4,28.0,112.0,Pix
+204,2026-09-03,20:14,Prato executivo,Pratos principais,2,26.6,53.2,Pix
+205,2026-09-22,13:49,Batata frita,Acompanhamentos,1,11.4,11.4,Cartão de crédito
+206,2026-09-16,19:00,Brownie,Sobremesas,1,10.5,10.5,Pix
+207,2026-09-21,22:43,Pizza individual,Pizzas,1,30.4,30.4,Pix
+208,2026-09-13,19:45,Salada,Pratos leves,2,18.0,36.0,Cartão de débito
+209,2026-09-29,14:24,Refrigerante,Bebidas,2,6.65,13.3,Cartão de débito
+210,2026-09-15,12:34,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+211,2026-09-09,12:04,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+212,2026-09-24,19:44,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de débito
+213,2026-09-09,17:49,Salada,Pratos leves,1,18.0,18.0,Cartão de débito
+214,2026-09-12,13:19,Batata frita,Acompanhamentos,2,12.6,25.2,Cartão de crédito
+215,2026-09-10,13:22,Hambúrguer artesanal,Lanches,2,26.25,52.5,Pix
+216,2026-09-04,13:09,Prato executivo,Pratos principais,1,26.6,26.6,Dinheiro
+217,2026-09-26,19:08,Batata frita,Acompanhamentos,1,11.4,11.4,Dinheiro
+218,2026-09-27,21:27,Pizza individual,Pizzas,2,30.4,60.8,Pix
+219,2026-09-08,18:44,Suco natural,Bebidas,2,9.0,18.0,Pix
+220,2026-09-22,11:55,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+221,2026-09-08,20:45,Suco natural,Bebidas,1,9.45,9.45,Cartão de crédito
+222,2026-09-09,14:27,Refrigerante,Bebidas,1,7.0,7.0,Pix
+223,2026-09-01,21:12,Refrigerante,Bebidas,1,7.35,7.35,Cartão de crédito
+224,2026-09-27,16:50,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+225,2026-09-14,19:11,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de crédito
+226,2026-09-07,13:04,Prato executivo,Pratos principais,1,26.6,26.6,Pix
+227,2026-09-08,14:03,Pizza individual,Pizzas,1,32.0,32.0,Cartão de débito
+228,2026-09-07,21:41,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de crédito
+229,2026-09-13,20:07,Salada,Pratos leves,2,18.9,37.8,Dinheiro
+230,2026-09-16,11:12,Pizza individual,Pizzas,3,32.0,96.0,Cartão de crédito
+231,2026-09-28,13:48,Brownie,Sobremesas,1,10.0,10.0,Dinheiro
+232,2026-09-15,14:48,Suco natural,Bebidas,1,9.0,9.0,Pix
+233,2026-09-07,12:11,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+234,2026-09-11,15:48,Prato executivo,Pratos principais,3,28.0,84.0,Pix
+235,2026-09-24,15:19,Suco natural,Bebidas,1,8.55,8.55,Cartão de crédito
+236,2026-09-20,14:58,Pizza individual,Pizzas,1,32.0,32.0,Pix
+237,2026-09-16,14:43,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+238,2026-09-23,20:58,Suco natural,Bebidas,2,9.45,18.9,Pix
+239,2026-09-20,14:56,Prato executivo,Pratos principais,1,29.4,29.4,Pix
+240,2026-09-01,19:54,Hambúrguer artesanal,Lanches,2,25.0,50.0,Cartão de débito
+241,2026-09-08,16:29,Hambúrguer artesanal,Lanches,2,26.25,52.5,Cartão de débito
+242,2026-09-10,14:51,Pizza individual,Pizzas,1,32.0,32.0,Cartão de débito
+243,2026-09-05,17:29,Brownie,Sobremesas,3,10.5,31.5,Pix
+244,2026-09-26,18:57,Pizza individual,Pizzas,1,33.6,33.6,Cartão de débito
+245,2026-09-16,18:28,Brownie,Sobremesas,1,10.5,10.5,Pix
+246,2026-09-13,15:07,Salada,Pratos leves,2,17.1,34.2,Pix
+247,2026-09-22,21:18,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de crédito
+248,2026-09-14,12:37,Pizza individual,Pizzas,1,33.6,33.6,Pix
+249,2026-09-18,17:27,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+250,2026-09-06,12:30,Batata frita,Acompanhamentos,2,12.6,25.2,Dinheiro
+251,2026-09-08,19:04,Prato executivo,Pratos principais,2,28.0,56.0,Cartão de crédito
+252,2026-09-13,11:12,Brownie,Sobremesas,3,10.0,30.0,Pix
+253,2026-09-07,13:42,Prato executivo,Pratos principais,1,26.6,26.6,Cartão de débito
+254,2026-09-29,12:16,Prato executivo,Pratos principais,1,26.6,26.6,Cartão de crédito
+255,2026-09-03,18:54,Batata frita,Acompanhamentos,1,12.6,12.6,Dinheiro
+256,2026-09-02,14:47,Pizza individual,Pizzas,3,30.4,91.2,Pix
+257,2026-09-21,19:52,Prato executivo,Pratos principais,4,28.0,112.0,Dinheiro
+258,2026-09-26,12:55,Suco natural,Bebidas,1,9.45,9.45,Cartão de débito
+259,2026-09-07,19:58,Batata frita,Acompanhamentos,1,12.6,12.6,Pix
+260,2026-09-12,14:06,Hambúrguer artesanal,Lanches,2,23.75,47.5,Cartão de crédito
+261,2026-09-06,18:55,Hambúrguer artesanal,Lanches,1,26.25,26.25,Dinheiro
+262,2026-09-07,13:23,Prato executivo,Pratos principais,4,28.0,112.0,Pix
+263,2026-09-17,12:02,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de débito
+264,2026-09-18,17:39,Hambúrguer artesanal,Lanches,2,25.0,50.0,Cartão de crédito
+265,2026-09-20,21:51,Pizza individual,Pizzas,1,32.0,32.0,Cartão de crédito
+266,2026-09-07,21:50,Salada,Pratos leves,1,18.0,18.0,Pix
+267,2026-09-19,19:19,Refrigerante,Bebidas,1,7.35,7.35,Cartão de débito
+268,2026-09-07,12:42,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+269,2026-09-16,17:31,Batata frita,Acompanhamentos,4,11.4,45.6,Cartão de crédito
+270,2026-09-15,15:58,Suco natural,Bebidas,1,8.55,8.55,Cartão de crédito
+271,2026-09-19,22:03,Batata frita,Acompanhamentos,3,11.4,34.2,Pix
+272,2026-09-15,20:43,Salada,Pratos leves,1,18.0,18.0,Cartão de crédito
+273,2026-09-06,19:51,Pizza individual,Pizzas,2,33.6,67.2,Dinheiro
+274,2026-09-21,14:35,Salada,Pratos leves,1,18.0,18.0,Cartão de débito
+275,2026-09-15,13:27,Refrigerante,Bebidas,1,7.0,7.0,Cartão de crédito
+276,2026-09-06,19:13,Pizza individual,Pizzas,1,33.6,33.6,Dinheiro
+277,2026-09-25,13:09,Pizza individual,Pizzas,1,30.4,30.4,Cartão de débito
+278,2026-09-27,19:50,Pizza individual,Pizzas,1,30.4,30.4,Pix
+279,2026-09-12,13:16,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+280,2026-09-22,16:14,Refrigerante,Bebidas,2,7.35,14.7,Cartão de crédito
+281,2026-09-14,13:49,Pizza individual,Pizzas,1,30.4,30.4,Pix
+282,2026-09-15,13:54,Pizza individual,Pizzas,1,33.6,33.6,Pix
+283,2026-09-01,13:26,Pizza individual,Pizzas,1,32.0,32.0,Dinheiro
+284,2026-09-23,16:37,Prato executivo,Pratos principais,4,28.0,112.0,Cartão de crédito
+285,2026-09-14,21:53,Salada,Pratos leves,1,18.9,18.9,Pix
+286,2026-09-03,16:28,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de crédito
+287,2026-09-20,12:50,Pizza individual,Pizzas,2,30.4,60.8,Dinheiro
+288,2026-09-26,21:07,Pizza individual,Pizzas,1,33.6,33.6,Pix
+289,2026-09-25,21:36,Pizza individual,Pizzas,1,32.0,32.0,Pix
+290,2026-09-09,13:44,Brownie,Sobremesas,1,9.5,9.5,Cartão de débito
+291,2026-09-01,13:40,Hambúrguer artesanal,Lanches,2,26.25,52.5,Cartão de débito
+292,2026-09-08,12:17,Salada,Pratos leves,1,18.9,18.9,Pix
+293,2026-09-11,13:57,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de débito
+294,2026-09-08,20:34,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+295,2026-09-18,22:34,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de débito
+296,2026-09-16,12:08,Refrigerante,Bebidas,1,7.0,7.0,Pix
+297,2026-09-06,15:11,Batata frita,Acompanhamentos,2,12.0,24.0,Cartão de crédito
+298,2026-09-20,22:09,Batata frita,Acompanhamentos,3,12.0,36.0,Pix
+299,2026-09-30,20:43,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+300,2026-09-07,16:14,Salada,Pratos leves,3,17.1,51.3,Cartão de débito
+301,2026-09-20,13:15,Pizza individual,Pizzas,1,30.4,30.4,Pix
+302,2026-09-29,13:24,Batata frita,Acompanhamentos,1,12.6,12.6,Pix
+303,2026-09-24,20:38,Hambúrguer artesanal,Lanches,3,25.0,75.0,Cartão de débito
+304,2026-09-26,13:31,Prato executivo,Pratos principais,1,26.6,26.6,Cartão de crédito
+305,2026-09-17,12:45,Salada,Pratos leves,3,17.1,51.3,Cartão de crédito
+306,2026-09-22,21:11,Refrigerante,Bebidas,2,7.0,14.0,Cartão de débito
+307,2026-09-19,12:17,Pizza individual,Pizzas,1,33.6,33.6,Cartão de crédito
+308,2026-09-16,14:49,Prato executivo,Pratos principais,1,29.4,29.4,Cartão de débito
+309,2026-09-09,17:40,Hambúrguer artesanal,Lanches,2,25.0,50.0,Cartão de débito
+310,2026-09-29,21:09,Pizza individual,Pizzas,2,33.6,67.2,Cartão de crédito
+311,2026-09-03,12:59,Batata frita,Acompanhamentos,3,11.4,34.2,Cartão de débito
+312,2026-09-09,14:36,Prato executivo,Pratos principais,1,29.4,29.4,Cartão de débito
+313,2026-09-07,18:20,Refrigerante,Bebidas,2,7.35,14.7,Pix
+314,2026-09-01,19:19,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+315,2026-09-25,11:51,Batata frita,Acompanhamentos,3,12.6,37.8,Cartão de débito
+316,2026-09-02,13:31,Refrigerante,Bebidas,3,7.35,22.05,Pix
+317,2026-09-17,20:31,Pizza individual,Pizzas,1,32.0,32.0,Dinheiro
+318,2026-09-01,19:06,Refrigerante,Bebidas,1,7.0,7.0,Cartão de crédito
+319,2026-09-04,19:26,Hambúrguer artesanal,Lanches,3,26.25,78.75,Pix
+320,2026-09-25,18:07,Brownie,Sobremesas,3,9.5,28.5,Dinheiro
+321,2026-09-25,12:19,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+322,2026-09-04,22:05,Hambúrguer artesanal,Lanches,2,23.75,47.5,Cartão de crédito
+323,2026-09-03,19:46,Prato executivo,Pratos principais,2,28.0,56.0,Cartão de crédito
+324,2026-09-16,15:42,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de débito
+325,2026-09-24,12:15,Pizza individual,Pizzas,2,33.6,67.2,Cartão de crédito
+326,2026-09-10,20:52,Salada,Pratos leves,1,17.1,17.1,Pix
+327,2026-09-14,21:41,Pizza individual,Pizzas,1,30.4,30.4,Cartão de crédito
+328,2026-09-09,18:26,Suco natural,Bebidas,1,9.0,9.0,Cartão de crédito
+329,2026-09-19,19:40,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+330,2026-09-13,13:19,Refrigerante,Bebidas,1,7.0,7.0,Cartão de débito
+331,2026-09-14,20:32,Batata frita,Acompanhamentos,1,11.4,11.4,Dinheiro
+332,2026-09-19,16:57,Suco natural,Bebidas,2,9.0,18.0,Pix
+333,2026-09-13,16:30,Prato executivo,Pratos principais,1,28.0,28.0,Dinheiro
+334,2026-09-15,15:35,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+335,2026-09-20,20:25,Refrigerante,Bebidas,1,6.65,6.65,Pix
+336,2026-09-18,21:58,Suco natural,Bebidas,1,8.55,8.55,Cartão de crédito
+337,2026-09-10,20:24,Pizza individual,Pizzas,3,33.6,100.8,Cartão de débito
+338,2026-09-16,20:21,Pizza individual,Pizzas,1,33.6,33.6,Pix
+339,2026-09-21,18:15,Brownie,Sobremesas,4,9.5,38.0,Cartão de crédito
+340,2026-09-16,20:24,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de débito
+341,2026-09-07,15:18,Brownie,Sobremesas,4,10.5,42.0,Cartão de débito
+342,2026-09-28,13:02,Suco natural,Bebidas,1,8.55,8.55,Cartão de crédito
+343,2026-09-18,14:38,Refrigerante,Bebidas,1,7.0,7.0,Pix
+344,2026-09-10,13:31,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de débito
+345,2026-09-30,11:33,Pizza individual,Pizzas,1,30.4,30.4,Pix
+346,2026-09-20,12:00,Suco natural,Bebidas,1,8.55,8.55,Cartão de débito
+347,2026-09-04,18:09,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de débito
+348,2026-09-03,21:07,Hambúrguer artesanal,Lanches,3,23.75,71.25,Cartão de crédito
+349,2026-09-21,13:09,Refrigerante,Bebidas,2,6.65,13.3,Dinheiro
+350,2026-09-18,16:33,Batata frita,Acompanhamentos,1,11.4,11.4,Pix
+351,2026-09-23,14:02,Refrigerante,Bebidas,1,6.65,6.65,Cartão de crédito
+352,2026-09-14,18:37,Salada,Pratos leves,2,18.9,37.8,Pix
+353,2026-09-26,18:28,Pizza individual,Pizzas,1,33.6,33.6,Cartão de crédito
+354,2026-09-07,15:04,Prato executivo,Pratos principais,3,26.6,79.8,Pix
+355,2026-09-19,11:55,Prato executivo,Pratos principais,3,28.0,84.0,Cartão de débito
+356,2026-09-01,22:11,Brownie,Sobremesas,1,10.5,10.5,Pix
+357,2026-09-03,18:50,Suco natural,Bebidas,1,9.0,9.0,Pix
+358,2026-09-18,19:42,Refrigerante,Bebidas,2,6.65,13.3,Cartão de crédito
+359,2026-09-22,14:30,Brownie,Sobremesas,2,9.5,19.0,Pix
+360,2026-09-12,13:43,Brownie,Sobremesas,2,10.0,20.0,Pix
+361,2026-09-29,14:51,Prato executivo,Pratos principais,1,28.0,28.0,Dinheiro
+362,2026-09-19,13:05,Brownie,Sobremesas,1,10.5,10.5,Pix
+363,2026-09-21,14:40,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+364,2026-09-23,14:01,Suco natural,Bebidas,2,9.45,18.9,Cartão de crédito
+365,2026-09-25,19:57,Hambúrguer artesanal,Lanches,3,26.25,78.75,Pix
+366,2026-09-15,12:11,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+367,2026-09-07,15:26,Suco natural,Bebidas,1,9.0,9.0,Cartão de crédito
+368,2026-09-01,14:19,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+369,2026-09-11,14:27,Salada,Pratos leves,1,18.9,18.9,Cartão de crédito
+370,2026-09-16,11:37,Pizza individual,Pizzas,1,32.0,32.0,Pix
+371,2026-09-03,21:46,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+372,2026-09-23,20:30,Prato executivo,Pratos principais,4,28.0,112.0,Pix
+373,2026-09-11,17:26,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+374,2026-09-30,15:06,Pizza individual,Pizzas,1,33.6,33.6,Dinheiro
+375,2026-09-09,12:28,Hambúrguer artesanal,Lanches,3,26.25,78.75,Cartão de crédito
+376,2026-09-08,12:32,Prato executivo,Pratos principais,1,28.0,28.0,Dinheiro
+377,2026-09-30,17:15,Prato executivo,Pratos principais,1,26.6,26.6,Cartão de débito
+378,2026-09-09,14:19,Brownie,Sobremesas,1,10.0,10.0,Pix
+379,2026-09-06,14:01,Hambúrguer artesanal,Lanches,2,25.0,50.0,Cartão de crédito
+380,2026-09-06,13:30,Pizza individual,Pizzas,2,32.0,64.0,Cartão de crédito
+381,2026-09-20,20:21,Suco natural,Bebidas,1,8.55,8.55,Pix
+382,2026-09-28,11:33,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de débito
+383,2026-09-11,20:07,Prato executivo,Pratos principais,1,26.6,26.6,Cartão de crédito
+384,2026-09-22,22:29,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de crédito
+385,2026-09-24,18:10,Hambúrguer artesanal,Lanches,3,25.0,75.0,Pix
+386,2026-09-08,12:45,Pizza individual,Pizzas,1,30.4,30.4,Pix
+387,2026-09-09,14:11,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+388,2026-09-10,11:13,Salada,Pratos leves,4,17.1,68.4,Dinheiro
+389,2026-09-02,17:30,Pizza individual,Pizzas,2,30.4,60.8,Cartão de débito
+390,2026-09-23,21:10,Salada,Pratos leves,2,18.0,36.0,Pix
+391,2026-09-03,12:55,Brownie,Sobremesas,2,9.5,19.0,Cartão de crédito
+392,2026-09-03,11:40,Salada,Pratos leves,1,18.9,18.9,Cartão de débito
+393,2026-09-11,13:05,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+394,2026-09-14,14:51,Prato executivo,Pratos principais,1,28.0,28.0,Cartão de débito
+395,2026-09-28,14:25,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de crédito
+396,2026-09-08,12:46,Suco natural,Bebidas,1,9.0,9.0,Cartão de débito
+397,2026-09-29,22:15,Salada,Pratos leves,3,18.0,54.0,Pix
+398,2026-09-26,17:33,Salada,Pratos leves,1,17.1,17.1,Pix
+399,2026-09-05,12:55,Suco natural,Bebidas,2,8.55,17.1,Cartão de crédito
+400,2026-09-02,20:00,Batata frita,Acompanhamentos,1,11.4,11.4,Cartão de crédito
+401,2026-09-12,21:07,Prato executivo,Pratos principais,1,26.6,26.6,Cartão de crédito
+402,2026-09-10,19:29,Hambúrguer artesanal,Lanches,1,25.0,25.0,Dinheiro
+403,2026-09-23,21:27,Batata frita,Acompanhamentos,3,12.6,37.8,Pix
+404,2026-09-03,21:39,Pizza individual,Pizzas,1,33.6,33.6,Cartão de crédito
+405,2026-09-23,13:24,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+406,2026-09-22,11:06,Pizza individual,Pizzas,2,32.0,64.0,Pix
+407,2026-09-24,19:56,Prato executivo,Pratos principais,1,29.4,29.4,Pix
+408,2026-09-10,17:28,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+409,2026-09-20,13:23,Pizza individual,Pizzas,2,30.4,60.8,Pix
+410,2026-09-12,17:59,Pizza individual,Pizzas,1,33.6,33.6,Dinheiro
+411,2026-09-09,21:31,Salada,Pratos leves,1,18.9,18.9,Cartão de crédito
+412,2026-09-13,22:48,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+413,2026-09-22,17:45,Refrigerante,Bebidas,2,7.0,14.0,Cartão de crédito
+414,2026-09-19,20:35,Prato executivo,Pratos principais,1,29.4,29.4,Cartão de crédito
+415,2026-09-22,20:12,Refrigerante,Bebidas,1,6.65,6.65,Pix
+416,2026-09-06,19:18,Hambúrguer artesanal,Lanches,3,23.75,71.25,Cartão de débito
+417,2026-09-03,13:11,Brownie,Sobremesas,2,10.0,20.0,Pix
+418,2026-09-19,13:41,Refrigerante,Bebidas,1,6.65,6.65,Pix
+419,2026-09-29,21:43,Salada,Pratos leves,1,17.1,17.1,Cartão de crédito
+420,2026-09-15,14:47,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de débito
+421,2026-09-19,12:59,Batata frita,Acompanhamentos,1,12.6,12.6,Pix
+422,2026-09-11,13:06,Batata frita,Acompanhamentos,3,12.6,37.8,Pix
+423,2026-09-29,14:04,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+424,2026-09-30,13:07,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+425,2026-09-10,12:49,Batata frita,Acompanhamentos,2,11.4,22.8,Pix
+426,2026-09-27,18:39,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de débito
+427,2026-09-29,19:17,Hambúrguer artesanal,Lanches,2,26.25,52.5,Pix
+428,2026-09-26,11:53,Prato executivo,Pratos principais,1,26.6,26.6,Cartão de crédito
+429,2026-09-24,20:25,Batata frita,Acompanhamentos,1,12.6,12.6,Pix
+430,2026-09-30,20:56,Batata frita,Acompanhamentos,3,11.4,34.2,Cartão de crédito
+431,2026-09-28,13:41,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de crédito
+432,2026-09-16,14:41,Pizza individual,Pizzas,1,30.4,30.4,Pix
+433,2026-09-25,18:52,Hambúrguer artesanal,Lanches,2,26.25,52.5,Pix
+434,2026-09-26,12:34,Hambúrguer artesanal,Lanches,2,23.75,47.5,Dinheiro
+435,2026-09-09,19:02,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+436,2026-09-23,11:18,Brownie,Sobremesas,1,10.0,10.0,Pix
+437,2026-09-16,18:07,Suco natural,Bebidas,2,9.45,18.9,Cartão de débito
+438,2026-09-23,20:12,Suco natural,Bebidas,1,8.55,8.55,Pix
+439,2026-09-17,19:55,Brownie,Sobremesas,1,9.5,9.5,Cartão de crédito
+440,2026-09-17,12:23,Suco natural,Bebidas,1,8.55,8.55,Dinheiro
+441,2026-09-23,13:07,Salada,Pratos leves,1,17.1,17.1,Cartão de débito
+442,2026-09-28,12:03,Suco natural,Bebidas,2,9.45,18.9,Cartão de débito
+443,2026-09-27,18:43,Pizza individual,Pizzas,2,30.4,60.8,Cartão de crédito
+444,2026-09-29,19:24,Salada,Pratos leves,4,18.0,72.0,Pix
+445,2026-09-01,17:12,Batata frita,Acompanhamentos,1,11.4,11.4,Pix
+446,2026-09-02,18:45,Refrigerante,Bebidas,2,7.0,14.0,Cartão de crédito
+447,2026-09-09,18:47,Suco natural,Bebidas,1,9.45,9.45,Pix
+448,2026-09-04,17:58,Refrigerante,Bebidas,1,7.35,7.35,Cartão de crédito
+449,2026-09-06,19:13,Prato executivo,Pratos principais,1,29.4,29.4,Pix
+450,2026-09-18,15:50,Refrigerante,Bebidas,1,7.35,7.35,Pix
+451,2026-09-10,12:03,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+452,2026-09-29,13:56,Pizza individual,Pizzas,2,30.4,60.8,Pix
+453,2026-09-26,20:46,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+454,2026-09-29,12:57,Prato executivo,Pratos principais,1,29.4,29.4,Cartão de crédito
+455,2026-09-20,20:12,Batata frita,Acompanhamentos,1,12.0,12.0,Dinheiro
+456,2026-09-21,20:42,Hambúrguer artesanal,Lanches,3,23.75,71.25,Dinheiro
+457,2026-09-02,19:31,Batata frita,Acompanhamentos,1,12.6,12.6,Pix
+458,2026-09-04,13:19,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+459,2026-09-30,12:12,Suco natural,Bebidas,1,9.45,9.45,Cartão de débito
+460,2026-09-19,12:57,Prato executivo,Pratos principais,2,29.4,58.8,Cartão de crédito
+461,2026-09-17,19:37,Refrigerante,Bebidas,1,6.65,6.65,Cartão de crédito
+462,2026-09-29,20:08,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de crédito
+463,2026-09-01,14:26,Pizza individual,Pizzas,1,33.6,33.6,Dinheiro
+464,2026-09-12,13:36,Pizza individual,Pizzas,1,30.4,30.4,Cartão de crédito
+465,2026-09-04,21:38,Pizza individual,Pizzas,2,33.6,67.2,Pix
+466,2026-09-01,16:52,Suco natural,Bebidas,2,8.55,17.1,Cartão de débito
+467,2026-09-08,18:30,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de crédito
+468,2026-09-03,22:22,Suco natural,Bebidas,2,8.55,17.1,Cartão de débito
+469,2026-09-12,18:32,Refrigerante,Bebidas,2,7.35,14.7,Dinheiro
+470,2026-09-04,11:17,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+471,2026-09-19,14:26,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de débito
+472,2026-09-13,21:46,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de débito
+473,2026-09-15,14:05,Brownie,Sobremesas,3,10.0,30.0,Cartão de crédito
+474,2026-09-13,15:42,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+475,2026-09-25,19:13,Pizza individual,Pizzas,3,33.6,100.8,Cartão de crédito
+476,2026-09-25,20:05,Batata frita,Acompanhamentos,1,11.4,11.4,Cartão de débito
+477,2026-09-17,21:49,Prato executivo,Pratos principais,3,28.0,84.0,Dinheiro
+478,2026-09-07,18:08,Suco natural,Bebidas,1,9.0,9.0,Pix
+479,2026-09-21,12:14,Batata frita,Acompanhamentos,3,12.0,36.0,Cartão de crédito
+480,2026-09-19,15:14,Hambúrguer artesanal,Lanches,2,25.0,50.0,Pix
+481,2026-09-22,20:42,Suco natural,Bebidas,2,8.55,17.1,Cartão de débito
+482,2026-09-09,19:55,Refrigerante,Bebidas,2,7.35,14.7,Dinheiro
+483,2026-09-06,20:25,Refrigerante,Bebidas,1,7.35,7.35,Pix
+484,2026-09-28,18:32,Pizza individual,Pizzas,2,30.4,60.8,Pix
+485,2026-09-28,13:23,Batata frita,Acompanhamentos,2,12.0,24.0,Pix
+486,2026-09-27,18:23,Suco natural,Bebidas,1,9.0,9.0,Pix
+487,2026-09-15,18:28,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de débito
+488,2026-09-25,14:39,Prato executivo,Pratos principais,1,29.4,29.4,Cartão de crédito
+489,2026-09-20,19:17,Pizza individual,Pizzas,2,30.4,60.8,Cartão de crédito
+490,2026-09-08,21:23,Prato executivo,Pratos principais,4,28.0,112.0,Cartão de débito
+491,2026-09-06,20:09,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+492,2026-09-27,17:01,Salada,Pratos leves,2,18.0,36.0,Cartão de crédito
+493,2026-09-16,13:53,Hambúrguer artesanal,Lanches,2,26.25,52.5,Pix
+494,2026-09-30,13:49,Prato executivo,Pratos principais,1,26.6,26.6,Cartão de crédito
+495,2026-09-16,11:59,Suco natural,Bebidas,1,9.45,9.45,Pix
+496,2026-09-25,15:25,Refrigerante,Bebidas,2,6.65,13.3,Pix
+497,2026-09-05,21:23,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+498,2026-09-17,13:35,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de crédito
+499,2026-09-03,12:34,Prato executivo,Pratos principais,1,26.6,26.6,Pix
+500,2026-09-23,20:10,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+501,2026-09-29,19:13,Prato executivo,Pratos principais,1,28.0,28.0,Cartão de débito
+502,2026-09-27,20:30,Refrigerante,Bebidas,1,7.35,7.35,Cartão de crédito
+503,2026-09-23,12:55,Pizza individual,Pizzas,1,32.0,32.0,Cartão de crédito
+504,2026-09-29,19:03,Brownie,Sobremesas,1,10.5,10.5,Cartão de débito
+505,2026-09-07,11:53,Salada,Pratos leves,1,18.0,18.0,Cartão de crédito
+506,2026-09-20,13:31,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de crédito
+507,2026-09-07,13:21,Refrigerante,Bebidas,2,7.35,14.7,Dinheiro
+508,2026-09-17,14:32,Hambúrguer artesanal,Lanches,2,26.25,52.5,Dinheiro
+509,2026-09-25,18:50,Suco natural,Bebidas,1,9.0,9.0,Cartão de débito
+510,2026-09-21,22:00,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+511,2026-09-09,14:14,Refrigerante,Bebidas,1,7.35,7.35,Pix
+512,2026-09-05,21:12,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+513,2026-09-16,18:16,Batata frita,Acompanhamentos,3,12.6,37.8,Cartão de crédito
+514,2026-09-09,12:52,Brownie,Sobremesas,2,10.5,21.0,Cartão de crédito
+515,2026-09-08,20:13,Refrigerante,Bebidas,1,7.35,7.35,Cartão de crédito
+516,2026-09-14,20:45,Refrigerante,Bebidas,2,7.35,14.7,Pix
+517,2026-09-16,11:22,Salada,Pratos leves,1,18.0,18.0,Pix
+518,2026-09-14,13:22,Pizza individual,Pizzas,1,32.0,32.0,Cartão de débito
+519,2026-09-22,14:22,Batata frita,Acompanhamentos,2,12.0,24.0,Cartão de débito
+520,2026-09-10,21:27,Batata frita,Acompanhamentos,2,12.0,24.0,Cartão de crédito
+521,2026-09-30,17:24,Pizza individual,Pizzas,1,32.0,32.0,Pix
+522,2026-09-13,15:39,Prato executivo,Pratos principais,1,28.0,28.0,Cartão de crédito
+523,2026-09-27,11:27,Pizza individual,Pizzas,1,33.6,33.6,Pix
+524,2026-09-07,14:19,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+525,2026-09-10,14:32,Suco natural,Bebidas,1,9.0,9.0,Dinheiro
+526,2026-09-01,12:42,Hambúrguer artesanal,Lanches,4,23.75,95.0,Cartão de crédito
+527,2026-09-20,22:36,Hambúrguer artesanal,Lanches,4,25.0,100.0,Cartão de crédito
+528,2026-09-07,15:07,Prato executivo,Pratos principais,1,28.0,28.0,Dinheiro
+529,2026-09-15,19:22,Brownie,Sobremesas,1,10.0,10.0,Cartão de crédito
+530,2026-09-28,19:52,Suco natural,Bebidas,2,8.55,17.1,Cartão de crédito
+531,2026-09-10,13:09,Prato executivo,Pratos principais,1,26.6,26.6,Dinheiro
+532,2026-09-22,11:52,Refrigerante,Bebidas,1,6.65,6.65,Cartão de crédito
+533,2026-09-08,18:41,Pizza individual,Pizzas,2,32.0,64.0,Pix
+534,2026-09-18,18:43,Refrigerante,Bebidas,1,7.35,7.35,Pix
+535,2026-09-22,13:05,Hambúrguer artesanal,Lanches,4,26.25,105.0,Cartão de débito
+536,2026-09-07,12:39,Batata frita,Acompanhamentos,1,11.4,11.4,Cartão de débito
+537,2026-09-01,21:57,Hambúrguer artesanal,Lanches,2,23.75,47.5,Cartão de débito
+538,2026-09-05,17:11,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+539,2026-09-21,20:54,Brownie,Sobremesas,1,10.5,10.5,Pix
+540,2026-09-18,17:20,Pizza individual,Pizzas,1,30.4,30.4,Pix
+541,2026-09-08,19:28,Hambúrguer artesanal,Lanches,3,26.25,78.75,Cartão de débito
+542,2026-09-16,19:40,Refrigerante,Bebidas,3,7.35,22.05,Cartão de crédito
+543,2026-09-25,12:16,Suco natural,Bebidas,1,9.45,9.45,Pix
+544,2026-09-08,17:55,Suco natural,Bebidas,2,8.55,17.1,Cartão de débito
+545,2026-09-05,17:18,Suco natural,Bebidas,1,9.45,9.45,Pix
+546,2026-09-20,22:45,Prato executivo,Pratos principais,1,26.6,26.6,Pix
+547,2026-09-09,12:44,Salada,Pratos leves,1,18.0,18.0,Pix
+548,2026-09-04,20:15,Prato executivo,Pratos principais,2,26.6,53.2,Cartão de crédito
+549,2026-09-16,19:16,Brownie,Sobremesas,1,10.0,10.0,Pix
+550,2026-09-10,14:21,Batata frita,Acompanhamentos,1,12.6,12.6,Pix
+551,2026-09-13,13:08,Prato executivo,Pratos principais,1,28.0,28.0,Cartão de débito
+552,2026-09-12,12:22,Pizza individual,Pizzas,4,30.4,121.6,Cartão de crédito
+553,2026-09-22,11:37,Hambúrguer artesanal,Lanches,2,26.25,52.5,Dinheiro
+554,2026-09-12,20:26,Refrigerante,Bebidas,4,7.0,28.0,Cartão de crédito
+555,2026-09-10,21:38,Pizza individual,Pizzas,3,32.0,96.0,Cartão de crédito
+556,2026-09-03,20:36,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+557,2026-09-26,13:12,Suco natural,Bebidas,1,8.55,8.55,Cartão de débito
+558,2026-09-08,14:04,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de débito
+559,2026-09-02,11:26,Brownie,Sobremesas,2,10.0,20.0,Cartão de débito
+560,2026-09-22,21:39,Suco natural,Bebidas,1,9.0,9.0,Pix
+561,2026-09-08,12:13,Refrigerante,Bebidas,2,7.35,14.7,Pix
+562,2026-09-23,13:27,Suco natural,Bebidas,3,9.0,27.0,Cartão de débito
+563,2026-09-06,20:54,Brownie,Sobremesas,1,10.5,10.5,Pix
+564,2026-09-02,14:37,Hambúrguer artesanal,Lanches,3,23.75,71.25,Pix
+565,2026-09-02,20:57,Refrigerante,Bebidas,2,7.0,14.0,Cartão de crédito
+566,2026-09-10,13:01,Pizza individual,Pizzas,1,33.6,33.6,Cartão de crédito
+567,2026-09-18,15:39,Suco natural,Bebidas,1,9.45,9.45,Pix
+568,2026-09-21,13:39,Pizza individual,Pizzas,1,30.4,30.4,Cartão de crédito
+569,2026-09-02,13:11,Suco natural,Bebidas,1,9.0,9.0,Dinheiro
+570,2026-09-21,15:14,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de débito
+571,2026-09-16,20:45,Hambúrguer artesanal,Lanches,2,23.75,47.5,Pix
+572,2026-09-12,13:27,Hambúrguer artesanal,Lanches,2,26.25,52.5,Cartão de crédito
+573,2026-09-02,19:44,Prato executivo,Pratos principais,1,28.0,28.0,Cartão de crédito
+574,2026-09-01,14:48,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+575,2026-09-26,21:03,Pizza individual,Pizzas,4,30.4,121.6,Pix
+576,2026-09-29,19:04,Refrigerante,Bebidas,1,7.0,7.0,Pix
+577,2026-09-17,18:04,Brownie,Sobremesas,2,9.5,19.0,Dinheiro
+578,2026-09-22,19:20,Prato executivo,Pratos principais,1,26.6,26.6,Pix
+579,2026-09-02,21:30,Pizza individual,Pizzas,1,33.6,33.6,Pix
+580,2026-09-06,12:56,Prato executivo,Pratos principais,1,29.4,29.4,Pix
+581,2026-09-09,11:11,Suco natural,Bebidas,2,8.55,17.1,Pix
+582,2026-09-20,18:34,Hambúrguer artesanal,Lanches,3,23.75,71.25,Cartão de débito
+583,2026-09-10,21:55,Refrigerante,Bebidas,3,7.35,22.05,Pix
+584,2026-09-13,12:12,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de crédito
+585,2026-09-30,18:47,Hambúrguer artesanal,Lanches,2,23.75,47.5,Pix
+586,2026-09-11,13:04,Pizza individual,Pizzas,2,30.4,60.8,Cartão de débito
+587,2026-09-09,12:41,Salada,Pratos leves,2,18.0,36.0,Cartão de crédito
+588,2026-09-06,16:10,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+589,2026-09-16,12:09,Brownie,Sobremesas,1,9.5,9.5,Pix
+590,2026-09-11,21:56,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+591,2026-09-27,14:33,Salada,Pratos leves,3,17.1,51.3,Dinheiro
+592,2026-09-15,18:24,Batata frita,Acompanhamentos,1,11.4,11.4,Cartão de débito
+593,2026-09-03,13:06,Suco natural,Bebidas,1,8.55,8.55,Cartão de crédito
+594,2026-09-03,12:00,Pizza individual,Pizzas,1,32.0,32.0,Pix
+595,2026-09-30,21:45,Hambúrguer artesanal,Lanches,3,23.75,71.25,Cartão de crédito
+596,2026-09-18,19:34,Salada,Pratos leves,1,18.9,18.9,Cartão de crédito
+597,2026-09-05,12:19,Refrigerante,Bebidas,1,6.65,6.65,Pix
+598,2026-09-09,13:50,Suco natural,Bebidas,1,9.0,9.0,Pix
+599,2026-09-04,14:26,Refrigerante,Bebidas,1,7.0,7.0,Cartão de crédito
+600,2026-09-15,22:22,Batata frita,Acompanhamentos,1,12.6,12.6,Pix
+601,2026-09-05,14:56,Pizza individual,Pizzas,4,30.4,121.6,Pix
+602,2026-09-22,12:12,Suco natural,Bebidas,1,8.55,8.55,Dinheiro
+603,2026-09-25,17:56,Suco natural,Bebidas,1,9.0,9.0,Cartão de débito
+604,2026-09-02,12:05,Pizza individual,Pizzas,1,30.4,30.4,Cartão de crédito
+605,2026-09-24,20:42,Suco natural,Bebidas,2,9.45,18.9,Cartão de débito
+606,2026-09-13,17:34,Brownie,Sobremesas,1,9.5,9.5,Pix
+607,2026-09-03,14:14,Pizza individual,Pizzas,1,32.0,32.0,Pix
+608,2026-09-27,17:11,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+609,2026-09-21,19:30,Salada,Pratos leves,1,18.9,18.9,Pix
+610,2026-09-24,11:31,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de crédito
+611,2026-09-09,18:21,Batata frita,Acompanhamentos,2,11.4,22.8,Pix
+612,2026-09-21,14:16,Suco natural,Bebidas,1,9.0,9.0,Pix
+613,2026-09-18,19:41,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+614,2026-09-27,20:00,Batata frita,Acompanhamentos,1,11.4,11.4,Pix
+615,2026-09-20,15:54,Brownie,Sobremesas,1,9.5,9.5,Dinheiro
+616,2026-09-26,18:31,Refrigerante,Bebidas,1,6.65,6.65,Dinheiro
+617,2026-09-16,13:26,Hambúrguer artesanal,Lanches,2,23.75,47.5,Pix
+618,2026-09-30,19:51,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+619,2026-09-15,12:38,Prato executivo,Pratos principais,1,28.0,28.0,Cartão de débito
+620,2026-09-28,20:24,Pizza individual,Pizzas,1,32.0,32.0,Pix
+621,2026-09-24,12:39,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+622,2026-09-09,18:03,Hambúrguer artesanal,Lanches,2,26.25,52.5,Cartão de débito
+623,2026-09-15,19:20,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+624,2026-09-16,21:41,Prato executivo,Pratos principais,1,29.4,29.4,Cartão de crédito
+625,2026-09-28,13:59,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+626,2026-09-10,11:35,Pizza individual,Pizzas,1,32.0,32.0,Pix
+627,2026-09-27,21:21,Pizza individual,Pizzas,2,33.6,67.2,Pix
+628,2026-09-23,20:02,Suco natural,Bebidas,1,9.45,9.45,Pix
+629,2026-09-05,20:59,Prato executivo,Pratos principais,3,26.6,79.8,Cartão de débito
+630,2026-09-01,15:28,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de débito
+631,2026-09-03,18:47,Pizza individual,Pizzas,1,33.6,33.6,Cartão de crédito
+632,2026-09-30,15:47,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de crédito
+633,2026-09-25,21:49,Prato executivo,Pratos principais,1,26.6,26.6,Cartão de crédito
+634,2026-09-14,20:54,Refrigerante,Bebidas,2,7.0,14.0,Cartão de crédito
+635,2026-09-10,13:44,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de débito
+636,2026-09-01,18:22,Salada,Pratos leves,2,17.1,34.2,Cartão de débito
+637,2026-09-11,20:23,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de crédito
+638,2026-09-01,19:01,Batata frita,Acompanhamentos,2,12.0,24.0,Cartão de crédito
+639,2026-09-14,21:16,Refrigerante,Bebidas,4,6.65,26.6,Cartão de débito
+640,2026-09-30,20:54,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de débito
+641,2026-09-16,20:31,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+642,2026-09-16,12:55,Prato executivo,Pratos principais,1,26.6,26.6,Pix
+643,2026-09-30,16:00,Hambúrguer artesanal,Lanches,2,23.75,47.5,Pix
+644,2026-09-24,18:48,Pizza individual,Pizzas,3,30.4,91.2,Cartão de crédito
+645,2026-09-17,13:53,Pizza individual,Pizzas,1,32.0,32.0,Dinheiro
+646,2026-09-15,12:14,Prato executivo,Pratos principais,1,29.4,29.4,Pix
+647,2026-09-05,13:31,Salada,Pratos leves,1,18.0,18.0,Cartão de crédito
+648,2026-09-28,17:31,Batata frita,Acompanhamentos,3,12.6,37.8,Pix
+649,2026-09-09,20:58,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+650,2026-09-26,20:59,Pizza individual,Pizzas,1,30.4,30.4,Pix
+651,2026-09-18,20:23,Pizza individual,Pizzas,2,30.4,60.8,Cartão de débito
+652,2026-09-03,20:37,Refrigerante,Bebidas,3,7.0,21.0,Cartão de débito
+653,2026-09-30,16:23,Salada,Pratos leves,1,18.0,18.0,Pix
+654,2026-09-25,20:28,Hambúrguer artesanal,Lanches,4,23.75,95.0,Cartão de débito
+655,2026-09-23,21:52,Batata frita,Acompanhamentos,1,11.4,11.4,Cartão de crédito
+656,2026-09-04,13:26,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+657,2026-09-19,13:11,Refrigerante,Bebidas,1,7.0,7.0,Cartão de débito
+658,2026-09-19,18:34,Pizza individual,Pizzas,1,33.6,33.6,Pix
+659,2026-09-09,18:57,Pizza individual,Pizzas,1,30.4,30.4,Cartão de crédito
+660,2026-09-26,18:46,Refrigerante,Bebidas,2,7.35,14.7,Pix
+661,2026-09-07,22:06,Suco natural,Bebidas,1,9.0,9.0,Pix
+662,2026-09-18,20:04,Salada,Pratos leves,1,17.1,17.1,Pix
+663,2026-09-22,20:01,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+664,2026-09-23,14:16,Prato executivo,Pratos principais,1,26.6,26.6,Pix
+665,2026-09-28,13:18,Pizza individual,Pizzas,1,32.0,32.0,Pix
+666,2026-09-05,21:32,Hambúrguer artesanal,Lanches,3,23.75,71.25,Cartão de débito
+667,2026-09-08,13:40,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+668,2026-09-04,18:52,Suco natural,Bebidas,1,9.0,9.0,Pix
+669,2026-09-28,21:47,Pizza individual,Pizzas,1,30.4,30.4,Pix
+670,2026-09-09,19:00,Batata frita,Acompanhamentos,1,11.4,11.4,Pix
+671,2026-09-23,14:05,Brownie,Sobremesas,1,10.0,10.0,Pix
+672,2026-09-12,18:37,Suco natural,Bebidas,2,8.55,17.1,Cartão de crédito
+673,2026-09-09,11:17,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+674,2026-09-27,18:59,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+675,2026-09-08,15:40,Refrigerante,Bebidas,2,6.65,13.3,Dinheiro
+676,2026-09-23,20:53,Prato executivo,Pratos principais,2,29.4,58.8,Cartão de débito
+677,2026-09-25,16:56,Suco natural,Bebidas,1,9.45,9.45,Cartão de crédito
+678,2026-09-26,20:46,Brownie,Sobremesas,1,10.5,10.5,Cartão de crédito
+679,2026-09-04,21:45,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+680,2026-09-18,22:13,Refrigerante,Bebidas,2,6.65,13.3,Cartão de crédito
+681,2026-09-20,13:12,Prato executivo,Pratos principais,1,26.6,26.6,Cartão de crédito
+682,2026-09-03,13:51,Pizza individual,Pizzas,1,33.6,33.6,Pix
+683,2026-09-23,15:30,Salada,Pratos leves,1,18.0,18.0,Pix
+684,2026-09-11,13:00,Hambúrguer artesanal,Lanches,4,26.25,105.0,Pix
+685,2026-09-13,13:05,Hambúrguer artesanal,Lanches,2,26.25,52.5,Pix
+686,2026-09-16,19:17,Prato executivo,Pratos principais,3,28.0,84.0,Cartão de crédito
+687,2026-09-20,20:49,Batata frita,Acompanhamentos,2,12.0,24.0,Cartão de débito
+688,2026-09-03,22:39,Prato executivo,Pratos principais,3,26.6,79.8,Pix
+689,2026-09-11,21:31,Brownie,Sobremesas,1,10.5,10.5,Cartão de crédito
+690,2026-09-11,13:41,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de crédito
+691,2026-09-04,19:39,Salada,Pratos leves,1,17.1,17.1,Pix
+692,2026-09-09,13:04,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+693,2026-09-14,18:39,Prato executivo,Pratos principais,2,29.4,58.8,Pix
+694,2026-09-18,18:13,Batata frita,Acompanhamentos,1,11.4,11.4,Cartão de crédito
+695,2026-09-03,19:16,Prato executivo,Pratos principais,2,28.0,56.0,Cartão de crédito
+696,2026-09-19,11:32,Suco natural,Bebidas,1,9.45,9.45,Pix
+697,2026-09-25,18:56,Batata frita,Acompanhamentos,2,12.6,25.2,Cartão de crédito
+698,2026-09-13,13:04,Refrigerante,Bebidas,1,7.0,7.0,Cartão de débito
+699,2026-09-14,19:16,Refrigerante,Bebidas,2,6.65,13.3,Dinheiro
+700,2026-09-19,17:22,Refrigerante,Bebidas,1,7.35,7.35,Pix
+701,2026-09-16,13:25,Pizza individual,Pizzas,1,32.0,32.0,Pix
+702,2026-09-19,20:08,Refrigerante,Bebidas,1,7.0,7.0,Cartão de crédito
+703,2026-09-25,19:01,Pizza individual,Pizzas,3,32.0,96.0,Cartão de crédito
+704,2026-09-10,13:09,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+705,2026-09-05,12:06,Brownie,Sobremesas,1,9.5,9.5,Dinheiro
+706,2026-09-01,11:48,Refrigerante,Bebidas,3,7.0,21.0,Cartão de crédito
+707,2026-09-27,22:27,Hambúrguer artesanal,Lanches,4,23.75,95.0,Dinheiro
+708,2026-09-26,13:30,Refrigerante,Bebidas,1,6.65,6.65,Cartão de crédito
+709,2026-09-26,18:55,Pizza individual,Pizzas,1,33.6,33.6,Pix
+710,2026-09-05,12:44,Refrigerante,Bebidas,1,7.35,7.35,Pix
+711,2026-09-16,20:40,Prato executivo,Pratos principais,1,29.4,29.4,Cartão de crédito
+712,2026-09-25,16:48,Batata frita,Acompanhamentos,1,12.6,12.6,Pix
+713,2026-09-13,17:31,Refrigerante,Bebidas,1,7.0,7.0,Cartão de débito
+714,2026-09-07,14:16,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+715,2026-09-23,12:49,Prato executivo,Pratos principais,1,29.4,29.4,Cartão de crédito
+716,2026-09-18,11:36,Pizza individual,Pizzas,1,32.0,32.0,Cartão de crédito
+717,2026-09-13,12:29,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+718,2026-09-06,13:12,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de débito
+719,2026-09-26,15:17,Brownie,Sobremesas,3,10.5,31.5,Pix
+720,2026-09-22,18:12,Brownie,Sobremesas,1,10.5,10.5,Pix
+721,2026-09-11,12:18,Refrigerante,Bebidas,1,7.35,7.35,Pix
+722,2026-09-11,16:39,Batata frita,Acompanhamentos,1,11.4,11.4,Dinheiro
+723,2026-09-18,17:08,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+724,2026-09-07,12:41,Refrigerante,Bebidas,1,7.0,7.0,Cartão de crédito
+725,2026-09-02,13:34,Pizza individual,Pizzas,1,32.0,32.0,Cartão de crédito
+726,2026-09-07,22:28,Brownie,Sobremesas,1,10.5,10.5,Pix
+727,2026-09-26,13:19,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+728,2026-09-14,13:38,Pizza individual,Pizzas,2,33.6,67.2,Pix
+729,2026-09-10,13:32,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de crédito
+730,2026-09-05,13:59,Prato executivo,Pratos principais,1,26.6,26.6,Cartão de crédito
+731,2026-09-08,13:32,Batata frita,Acompanhamentos,1,11.4,11.4,Pix
+732,2026-09-22,13:24,Prato executivo,Pratos principais,2,26.6,53.2,Dinheiro
+733,2026-09-14,19:39,Batata frita,Acompanhamentos,3,12.0,36.0,Pix
+734,2026-09-16,19:12,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+735,2026-09-25,14:50,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+736,2026-09-23,21:45,Pizza individual,Pizzas,1,32.0,32.0,Pix
+737,2026-09-11,19:22,Brownie,Sobremesas,2,9.5,19.0,Cartão de crédito
+738,2026-09-17,20:19,Pizza individual,Pizzas,3,33.6,100.8,Pix
+739,2026-09-13,22:48,Refrigerante,Bebidas,1,7.0,7.0,Pix
+740,2026-09-18,20:39,Refrigerante,Bebidas,3,6.65,19.95,Pix
+741,2026-09-24,19:23,Batata frita,Acompanhamentos,1,11.4,11.4,Pix
+742,2026-09-01,19:26,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+743,2026-09-11,19:16,Pizza individual,Pizzas,1,33.6,33.6,Cartão de crédito
+744,2026-09-28,18:09,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de débito
+745,2026-09-18,13:50,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de crédito
+746,2026-09-18,19:30,Pizza individual,Pizzas,2,33.6,67.2,Cartão de crédito
+747,2026-09-15,21:18,Hambúrguer artesanal,Lanches,2,23.75,47.5,Cartão de débito
+748,2026-09-22,17:18,Prato executivo,Pratos principais,2,26.6,53.2,Cartão de crédito
+749,2026-09-11,13:46,Suco natural,Bebidas,2,9.45,18.9,Cartão de crédito
+750,2026-09-10,21:32,Prato executivo,Pratos principais,1,29.4,29.4,Dinheiro
+751,2026-09-19,17:09,Batata frita,Acompanhamentos,2,12.0,24.0,Cartão de débito
+752,2026-09-28,18:03,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+753,2026-09-04,20:30,Refrigerante,Bebidas,2,7.0,14.0,Cartão de crédito
+754,2026-09-12,11:03,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+755,2026-09-03,15:41,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de crédito
+756,2026-09-17,16:43,Hambúrguer artesanal,Lanches,3,25.0,75.0,Pix
+757,2026-09-21,13:27,Suco natural,Bebidas,1,9.0,9.0,Pix
+758,2026-09-26,19:01,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de crédito
+759,2026-09-20,22:27,Refrigerante,Bebidas,4,6.65,26.6,Cartão de débito
+760,2026-09-09,18:20,Brownie,Sobremesas,2,10.0,20.0,Cartão de débito
+761,2026-09-06,12:43,Refrigerante,Bebidas,1,7.0,7.0,Cartão de débito
+762,2026-09-28,12:54,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+763,2026-09-13,18:43,Prato executivo,Pratos principais,1,29.4,29.4,Pix
+764,2026-09-16,21:40,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de débito
+765,2026-09-26,18:06,Refrigerante,Bebidas,2,6.65,13.3,Pix
+766,2026-09-06,15:44,Refrigerante,Bebidas,1,6.65,6.65,Cartão de crédito
+767,2026-09-08,18:06,Hambúrguer artesanal,Lanches,2,25.0,50.0,Dinheiro
+768,2026-09-03,19:28,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+769,2026-09-25,21:13,Suco natural,Bebidas,1,9.45,9.45,Pix
+770,2026-09-17,22:41,Refrigerante,Bebidas,2,6.65,13.3,Pix
+771,2026-09-17,14:10,Prato executivo,Pratos principais,1,28.0,28.0,Cartão de débito
+772,2026-09-20,20:08,Batata frita,Acompanhamentos,2,12.0,24.0,Pix
+773,2026-09-14,11:51,Hambúrguer artesanal,Lanches,2,23.75,47.5,Pix
+774,2026-09-11,13:27,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+775,2026-09-17,21:27,Pizza individual,Pizzas,3,33.6,100.8,Pix
+776,2026-09-27,20:55,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de débito
+777,2026-09-17,20:47,Brownie,Sobremesas,1,9.5,9.5,Cartão de débito
+778,2026-09-25,13:52,Batata frita,Acompanhamentos,2,11.4,22.8,Pix
+779,2026-09-18,11:42,Pizza individual,Pizzas,1,33.6,33.6,Cartão de débito
+780,2026-09-04,12:54,Hambúrguer artesanal,Lanches,4,26.25,105.0,Cartão de crédito
+781,2026-09-06,12:05,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+782,2026-09-25,15:10,Suco natural,Bebidas,2,9.0,18.0,Cartão de crédito
+783,2026-09-08,22:42,Pizza individual,Pizzas,1,30.4,30.4,Cartão de crédito
+784,2026-09-04,14:46,Suco natural,Bebidas,1,9.45,9.45,Cartão de débito
+785,2026-09-07,20:15,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de débito
+786,2026-09-29,20:45,Prato executivo,Pratos principais,1,28.0,28.0,Cartão de crédito
+787,2026-09-21,13:03,Suco natural,Bebidas,1,8.55,8.55,Cartão de débito
+788,2026-09-23,21:56,Prato executivo,Pratos principais,1,26.6,26.6,Cartão de crédito
+789,2026-09-01,12:50,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de débito
+790,2026-09-16,12:01,Suco natural,Bebidas,1,8.55,8.55,Cartão de débito
+791,2026-09-11,20:56,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+792,2026-09-25,12:41,Hambúrguer artesanal,Lanches,3,25.0,75.0,Cartão de crédito
+793,2026-09-26,14:57,Batata frita,Acompanhamentos,2,12.6,25.2,Cartão de crédito
+794,2026-09-08,19:53,Refrigerante,Bebidas,1,7.35,7.35,Cartão de crédito
+795,2026-09-24,12:35,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de crédito
+796,2026-09-04,12:56,Hambúrguer artesanal,Lanches,2,25.0,50.0,Pix
+797,2026-09-22,11:53,Suco natural,Bebidas,1,8.55,8.55,Cartão de crédito
+798,2026-09-07,20:30,Pizza individual,Pizzas,1,33.6,33.6,Cartão de débito
+799,2026-09-05,13:34,Salada,Pratos leves,1,17.1,17.1,Pix
+800,2026-09-20,15:36,Salada,Pratos leves,1,17.1,17.1,Cartão de débito
+801,2026-09-21,19:47,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+802,2026-09-15,21:28,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+803,2026-09-20,19:03,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+804,2026-09-24,11:17,Batata frita,Acompanhamentos,1,11.4,11.4,Pix
+805,2026-09-16,13:36,Suco natural,Bebidas,1,9.0,9.0,Pix
+806,2026-09-06,13:17,Pizza individual,Pizzas,3,30.4,91.2,Cartão de débito
+807,2026-09-04,18:22,Suco natural,Bebidas,2,9.0,18.0,Pix
+808,2026-09-08,13:27,Pizza individual,Pizzas,3,30.4,91.2,Cartão de débito
+809,2026-09-17,15:06,Batata frita,Acompanhamentos,1,11.4,11.4,Pix
+810,2026-09-17,20:34,Refrigerante,Bebidas,2,7.35,14.7,Cartão de crédito
+811,2026-09-08,12:20,Suco natural,Bebidas,1,9.45,9.45,Cartão de crédito
+812,2026-09-25,15:21,Brownie,Sobremesas,1,9.5,9.5,Pix
+813,2026-09-18,19:09,Brownie,Sobremesas,1,9.5,9.5,Pix
+814,2026-09-28,19:04,Batata frita,Acompanhamentos,2,11.4,22.8,Cartão de crédito
+815,2026-09-27,20:14,Brownie,Sobremesas,1,10.5,10.5,Cartão de débito
+816,2026-09-20,13:23,Pizza individual,Pizzas,2,33.6,67.2,Pix
+817,2026-09-23,17:17,Suco natural,Bebidas,2,8.55,17.1,Pix
+818,2026-09-30,13:00,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de débito
+819,2026-09-03,11:46,Batata frita,Acompanhamentos,1,12.6,12.6,Pix
+820,2026-09-14,14:47,Hambúrguer artesanal,Lanches,2,25.0,50.0,Pix
+821,2026-09-23,17:35,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+822,2026-09-04,15:51,Salada,Pratos leves,1,17.1,17.1,Pix
+823,2026-09-17,20:24,Prato executivo,Pratos principais,2,26.6,53.2,Cartão de débito
+824,2026-09-17,19:50,Suco natural,Bebidas,2,8.55,17.1,Pix
+825,2026-09-19,16:39,Batata frita,Acompanhamentos,1,11.4,11.4,Cartão de débito
+826,2026-09-20,12:06,Hambúrguer artesanal,Lanches,1,25.0,25.0,Dinheiro
+827,2026-09-21,14:29,Pizza individual,Pizzas,4,30.4,121.6,Cartão de débito
+828,2026-09-08,13:13,Refrigerante,Bebidas,1,6.65,6.65,Cartão de crédito
+829,2026-09-11,19:15,Salada,Pratos leves,2,18.0,36.0,Cartão de crédito
+830,2026-09-01,22:59,Pizza individual,Pizzas,2,30.4,60.8,Pix
+831,2026-09-17,20:39,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+832,2026-09-18,21:49,Pizza individual,Pizzas,2,30.4,60.8,Pix
+833,2026-09-10,12:49,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de débito
+834,2026-09-21,20:44,Refrigerante,Bebidas,2,7.35,14.7,Cartão de crédito
+835,2026-09-13,19:54,Prato executivo,Pratos principais,1,29.4,29.4,Cartão de débito
+836,2026-09-15,13:24,Brownie,Sobremesas,1,9.5,9.5,Pix
+837,2026-09-28,14:19,Suco natural,Bebidas,3,9.0,27.0,Cartão de crédito
+838,2026-09-30,19:44,Prato executivo,Pratos principais,1,26.6,26.6,Pix
+839,2026-09-04,20:58,Pizza individual,Pizzas,2,33.6,67.2,Pix
+840,2026-09-15,13:34,Suco natural,Bebidas,1,8.55,8.55,Cartão de crédito
+841,2026-09-09,21:12,Suco natural,Bebidas,3,9.0,27.0,Cartão de crédito
+842,2026-09-04,20:52,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+843,2026-09-05,14:26,Pizza individual,Pizzas,2,33.6,67.2,Pix
+844,2026-09-02,19:10,Pizza individual,Pizzas,1,30.4,30.4,Pix
+845,2026-09-01,11:28,Pizza individual,Pizzas,4,33.6,134.4,Pix
+846,2026-09-28,14:50,Prato executivo,Pratos principais,2,28.0,56.0,Pix
+847,2026-09-21,15:07,Prato executivo,Pratos principais,3,26.6,79.8,Cartão de crédito
+848,2026-09-04,12:17,Prato executivo,Pratos principais,1,29.4,29.4,Pix
+849,2026-09-14,14:34,Salada,Pratos leves,1,18.0,18.0,Pix
+850,2026-09-27,12:26,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de crédito
+851,2026-09-21,12:08,Hambúrguer artesanal,Lanches,1,26.25,26.25,Dinheiro
+852,2026-09-27,11:20,Refrigerante,Bebidas,4,7.35,29.4,Pix
+853,2026-09-01,15:17,Prato executivo,Pratos principais,2,26.6,53.2,Pix
+854,2026-09-15,19:47,Batata frita,Acompanhamentos,2,12.6,25.2,Pix
+855,2026-09-06,17:28,Salada,Pratos leves,4,18.9,75.6,Pix
+856,2026-09-14,14:15,Pizza individual,Pizzas,1,30.4,30.4,Cartão de crédito
+857,2026-09-14,14:10,Salada,Pratos leves,1,17.1,17.1,Cartão de débito
+858,2026-09-19,18:03,Pizza individual,Pizzas,1,30.4,30.4,Cartão de crédito
+859,2026-09-11,15:08,Suco natural,Bebidas,1,9.45,9.45,Pix
+860,2026-09-19,14:42,Pizza individual,Pizzas,1,33.6,33.6,Pix
+861,2026-09-05,21:18,Pizza individual,Pizzas,1,33.6,33.6,Cartão de débito
+862,2026-09-28,19:11,Hambúrguer artesanal,Lanches,2,23.75,47.5,Pix
+863,2026-09-01,20:13,Pizza individual,Pizzas,1,30.4,30.4,Cartão de crédito
+864,2026-09-02,18:23,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+865,2026-09-01,16:21,Prato executivo,Pratos principais,1,28.0,28.0,Dinheiro
+866,2026-09-13,12:54,Batata frita,Acompanhamentos,1,12.6,12.6,Dinheiro
+867,2026-09-25,15:30,Pizza individual,Pizzas,2,30.4,60.8,Pix
+868,2026-09-18,19:02,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de crédito
+869,2026-09-29,12:00,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de crédito
+870,2026-09-09,13:39,Prato executivo,Pratos principais,1,29.4,29.4,Dinheiro
+871,2026-09-29,14:52,Refrigerante,Bebidas,1,6.65,6.65,Cartão de crédito
+872,2026-09-21,11:45,Brownie,Sobremesas,1,9.5,9.5,Pix
+873,2026-09-30,16:11,Prato executivo,Pratos principais,2,28.0,56.0,Pix
+874,2026-09-14,11:18,Salada,Pratos leves,2,18.0,36.0,Pix
+875,2026-09-22,15:35,Suco natural,Bebidas,1,8.55,8.55,Cartão de crédito
+876,2026-09-21,21:39,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de crédito
+877,2026-09-30,18:32,Refrigerante,Bebidas,1,7.0,7.0,Cartão de crédito
+878,2026-09-20,15:17,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de débito
+879,2026-09-24,18:54,Pizza individual,Pizzas,2,32.0,64.0,Pix
+880,2026-09-23,20:53,Hambúrguer artesanal,Lanches,1,23.75,23.75,Pix
+881,2026-09-01,15:52,Pizza individual,Pizzas,1,30.4,30.4,Pix
+882,2026-09-12,12:07,Hambúrguer artesanal,Lanches,2,25.0,50.0,Pix
+883,2026-09-12,20:43,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de crédito
+884,2026-09-29,19:36,Pizza individual,Pizzas,1,30.4,30.4,Cartão de débito
+885,2026-09-09,20:16,Refrigerante,Bebidas,1,7.0,7.0,Pix
+886,2026-09-09,15:55,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de crédito
+887,2026-09-08,17:35,Suco natural,Bebidas,1,9.0,9.0,Pix
+888,2026-09-21,14:35,Suco natural,Bebidas,1,8.55,8.55,Pix
+889,2026-09-22,20:51,Hambúrguer artesanal,Lanches,2,26.25,52.5,Dinheiro
+890,2026-09-12,13:59,Batata frita,Acompanhamentos,1,11.4,11.4,Cartão de crédito
+891,2026-09-07,13:28,Batata frita,Acompanhamentos,3,12.6,37.8,Cartão de crédito
+892,2026-09-24,13:53,Prato executivo,Pratos principais,2,26.6,53.2,Cartão de crédito
+893,2026-09-11,12:52,Refrigerante,Bebidas,1,7.35,7.35,Cartão de crédito
+894,2026-09-04,14:54,Pizza individual,Pizzas,2,33.6,67.2,Cartão de débito
+895,2026-09-04,21:40,Batata frita,Acompanhamentos,1,12.0,12.0,Pix
+896,2026-09-05,21:39,Pizza individual,Pizzas,1,32.0,32.0,Cartão de crédito
+897,2026-09-10,13:42,Salada,Pratos leves,2,18.0,36.0,Pix
+898,2026-09-24,19:38,Pizza individual,Pizzas,2,30.4,60.8,Cartão de crédito
+899,2026-09-16,20:11,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de crédito
+900,2026-09-30,20:02,Salada,Pratos leves,2,18.0,36.0,Cartão de crédito
+901,2026-09-18,19:13,Pizza individual,Pizzas,4,32.0,128.0,Pix
+902,2026-09-07,20:31,Pizza individual,Pizzas,2,30.4,60.8,Pix
+903,2026-09-22,16:09,Pizza individual,Pizzas,1,32.0,32.0,Pix
+904,2026-09-01,14:34,Suco natural,Bebidas,2,8.55,17.1,Pix
+905,2026-09-06,21:19,Suco natural,Bebidas,1,8.55,8.55,Pix
+906,2026-09-14,20:18,Prato executivo,Pratos principais,1,29.4,29.4,Pix
+907,2026-09-24,13:09,Pizza individual,Pizzas,2,32.0,64.0,Cartão de débito
+908,2026-09-06,12:27,Prato executivo,Pratos principais,2,26.6,53.2,Pix
+909,2026-09-20,13:35,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+910,2026-09-11,13:31,Salada,Pratos leves,1,18.0,18.0,Pix
+911,2026-09-20,20:26,Refrigerante,Bebidas,2,7.35,14.7,Pix
+912,2026-09-13,17:04,Refrigerante,Bebidas,1,6.65,6.65,Pix
+913,2026-09-26,16:30,Suco natural,Bebidas,1,9.0,9.0,Cartão de débito
+914,2026-09-28,21:28,Suco natural,Bebidas,1,9.0,9.0,Cartão de crédito
+915,2026-09-13,18:19,Hambúrguer artesanal,Lanches,1,26.25,26.25,Pix
+916,2026-09-26,17:18,Hambúrguer artesanal,Lanches,3,25.0,75.0,Pix
+917,2026-09-17,20:53,Pizza individual,Pizzas,1,30.4,30.4,Pix
+918,2026-09-10,13:09,Pizza individual,Pizzas,2,33.6,67.2,Pix
+919,2026-09-20,13:58,Batata frita,Acompanhamentos,1,12.6,12.6,Cartão de débito
+920,2026-09-04,13:03,Suco natural,Bebidas,1,9.0,9.0,Pix
+921,2026-09-17,12:10,Pizza individual,Pizzas,1,30.4,30.4,Cartão de crédito
+922,2026-09-28,18:02,Pizza individual,Pizzas,1,32.0,32.0,Pix
+923,2026-09-13,15:20,Batata frita,Acompanhamentos,4,12.0,48.0,Cartão de crédito
+924,2026-09-07,12:06,Refrigerante,Bebidas,1,7.0,7.0,Cartão de crédito
+925,2026-09-14,12:25,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+926,2026-09-24,21:49,Batata frita,Acompanhamentos,2,11.4,22.8,Pix
+927,2026-09-14,22:21,Suco natural,Bebidas,2,9.45,18.9,Cartão de débito
+928,2026-09-20,20:13,Pizza individual,Pizzas,1,32.0,32.0,Cartão de crédito
+929,2026-09-23,15:49,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de débito
+930,2026-09-16,13:25,Salada,Pratos leves,3,18.0,54.0,Pix
+931,2026-09-01,18:55,Salada,Pratos leves,1,18.0,18.0,Cartão de crédito
+932,2026-09-16,13:06,Suco natural,Bebidas,1,9.0,9.0,Pix
+933,2026-09-20,13:26,Prato executivo,Pratos principais,4,26.6,106.4,Pix
+934,2026-09-09,13:19,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+935,2026-09-08,13:02,Prato executivo,Pratos principais,2,26.6,53.2,Pix
+936,2026-09-17,21:15,Prato executivo,Pratos principais,3,26.6,79.8,Cartão de crédito
+937,2026-09-18,13:53,Refrigerante,Bebidas,1,7.35,7.35,Pix
+938,2026-09-15,12:21,Pizza individual,Pizzas,1,30.4,30.4,Cartão de crédito
+939,2026-09-03,22:18,Prato executivo,Pratos principais,1,29.4,29.4,Cartão de crédito
+940,2026-09-13,19:30,Refrigerante,Bebidas,1,7.0,7.0,Pix
+941,2026-09-20,18:42,Prato executivo,Pratos principais,1,29.4,29.4,Pix
+942,2026-09-06,13:36,Batata frita,Acompanhamentos,1,11.4,11.4,Cartão de crédito
+943,2026-09-17,11:23,Refrigerante,Bebidas,1,6.65,6.65,Pix
+944,2026-09-26,17:27,Suco natural,Bebidas,1,9.45,9.45,Cartão de crédito
+945,2026-09-23,19:07,Prato executivo,Pratos principais,4,29.4,117.6,Pix
+946,2026-09-14,20:12,Pizza individual,Pizzas,1,32.0,32.0,Pix
+947,2026-09-09,13:27,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+948,2026-09-28,12:53,Pizza individual,Pizzas,3,32.0,96.0,Cartão de débito
+949,2026-09-10,15:24,Pizza individual,Pizzas,1,32.0,32.0,Pix
+950,2026-09-09,12:20,Hambúrguer artesanal,Lanches,1,25.0,25.0,Cartão de crédito
+951,2026-09-24,12:26,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de débito
+952,2026-09-08,21:12,Batata frita,Acompanhamentos,2,12.0,24.0,Cartão de crédito
+953,2026-09-22,12:11,Batata frita,Acompanhamentos,1,11.4,11.4,Pix
+954,2026-09-05,13:54,Batata frita,Acompanhamentos,2,11.4,22.8,Cartão de crédito
+955,2026-09-13,12:12,Prato executivo,Pratos principais,1,28.0,28.0,Pix
+956,2026-09-02,20:26,Prato executivo,Pratos principais,1,29.4,29.4,Cartão de crédito
+957,2026-09-25,13:25,Refrigerante,Bebidas,1,7.0,7.0,Cartão de débito
+958,2026-09-05,14:15,Pizza individual,Pizzas,2,30.4,60.8,Cartão de débito
+959,2026-09-05,21:29,Prato executivo,Pratos principais,2,29.4,58.8,Pix
+960,2026-09-26,20:55,Refrigerante,Bebidas,1,7.0,7.0,Cartão de débito
+961,2026-09-23,13:57,Brownie,Sobremesas,1,10.5,10.5,Pix
+962,2026-09-06,20:36,Pizza individual,Pizzas,1,32.0,32.0,Pix
+963,2026-09-20,20:26,Refrigerante,Bebidas,2,7.35,14.7,Dinheiro
+964,2026-09-18,13:19,Hambúrguer artesanal,Lanches,1,23.75,23.75,Cartão de crédito
+965,2026-09-23,14:43,Hambúrguer artesanal,Lanches,2,23.75,47.5,Pix
+966,2026-09-30,13:57,Batata frita,Acompanhamentos,1,11.4,11.4,Pix
+967,2026-09-09,14:38,Batata frita,Acompanhamentos,1,11.4,11.4,Pix
+968,2026-09-28,14:29,Suco natural,Bebidas,2,8.55,17.1,Pix
+969,2026-09-11,12:08,Suco natural,Bebidas,3,9.45,28.35,Pix
+970,2026-09-14,20:15,Pizza individual,Pizzas,1,33.6,33.6,Pix
+971,2026-09-09,19:46,Refrigerante,Bebidas,2,6.65,13.3,Pix
+972,2026-09-09,11:36,Suco natural,Bebidas,1,9.45,9.45,Pix
+973,2026-09-21,19:43,Refrigerante,Bebidas,1,7.0,7.0,Cartão de débito
+974,2026-09-28,19:37,Prato executivo,Pratos principais,3,28.0,84.0,Cartão de crédito
+975,2026-09-10,14:25,Salada,Pratos leves,2,17.1,34.2,Pix
+976,2026-09-03,21:28,Brownie,Sobremesas,1,10.5,10.5,Cartão de débito
+977,2026-09-02,14:49,Hambúrguer artesanal,Lanches,4,26.25,105.0,Cartão de crédito
+978,2026-09-01,19:31,Pizza individual,Pizzas,2,33.6,67.2,Pix
+979,2026-09-18,13:49,Refrigerante,Bebidas,2,7.35,14.7,Pix
+980,2026-09-06,20:39,Hambúrguer artesanal,Lanches,1,23.75,23.75,Dinheiro
+981,2026-09-07,14:33,Brownie,Sobremesas,1,9.5,9.5,Pix
+982,2026-09-14,14:17,Refrigerante,Bebidas,1,6.65,6.65,Cartão de crédito
+983,2026-09-08,14:12,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+984,2026-09-22,12:45,Salada,Pratos leves,1,17.1,17.1,Cartão de débito
+985,2026-09-21,13:19,Refrigerante,Bebidas,1,7.0,7.0,Dinheiro
+986,2026-09-01,12:02,Batata frita,Acompanhamentos,1,12.0,12.0,Cartão de débito
+987,2026-09-01,21:00,Refrigerante,Bebidas,3,6.65,19.95,Dinheiro
+988,2026-09-25,18:01,Batata frita,Acompanhamentos,2,12.0,24.0,Cartão de crédito
+989,2026-09-12,12:43,Prato executivo,Pratos principais,1,26.6,26.6,Pix
+990,2026-09-29,12:22,Salada,Pratos leves,2,18.9,37.8,Dinheiro
+991,2026-09-15,20:16,Pizza individual,Pizzas,1,32.0,32.0,Pix
+992,2026-09-14,18:30,Hambúrguer artesanal,Lanches,3,26.25,78.75,Cartão de crédito
+993,2026-09-06,19:10,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+994,2026-09-21,12:45,Hambúrguer artesanal,Lanches,2,26.25,52.5,Cartão de débito
+995,2026-09-14,17:08,Hambúrguer artesanal,Lanches,2,25.0,50.0,Dinheiro
+996,2026-09-02,13:54,Hambúrguer artesanal,Lanches,1,26.25,26.25,Cartão de crédito
+997,2026-09-16,22:34,Hambúrguer artesanal,Lanches,1,25.0,25.0,Pix
+998,2026-09-11,21:15,Prato executivo,Pratos principais,1,29.4,29.4,Pix
+999,2026-09-19,14:44,Refrigerante,Bebidas,1,7.35,7.35,Cartão de débito
+1000,2026-09-10,13:54,Pizza individual,Pizzas,1,33.6,33.6,Pix
